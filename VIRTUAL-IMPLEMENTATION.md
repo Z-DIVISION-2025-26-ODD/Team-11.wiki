@@ -1,4 +1,5 @@
-##3D modeling
+## 3D modeling
+
 <img width="1366" height="768" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/efacca2f-8349-4e0a-9e02-af62e5da35c0" />
 
 <img width="1366" height="768" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/22f82ad3-36cc-4346-bff4-1dcff4618ebc" />
@@ -31,7 +32,7 @@
 
 
 
-##Circuit Diagram 
+## Circuit Diagram 
 
 
 
@@ -73,7 +74,7 @@
 
 <img width="1366" height="768" alt="Screenshot (91)" src="https://github.com/user-attachments/assets/9131cd47-5234-4b7f-bdc4-2c4181d218c5" />
 
-##Final design 
+## Final design 
 <img width="1366" height="768" alt="Screenshot (95)" src="https://github.com/user-attachments/assets/ff6f0278-f94f-455c-944c-1a7570fd8dad" />
 
 
@@ -91,7 +92,7 @@
 
 
 
-##Bill of materials 
+## Bill of materials 
 
 
 
