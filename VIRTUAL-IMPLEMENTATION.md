@@ -89,7 +89,6 @@
 
 
 
-
 <img width="1366" height="768" alt="Screenshot (92)" src="https://github.com/user-attachments/assets/fad89ea5-d0d1-436d-997a-749804fe1d90" />
 
 <img width="1366" height="768" alt="Screenshot (93)" src="https://github.com/user-attachments/assets/7a909f55-8434-4f99-be9d-17783388543d" />
@@ -101,15 +100,29 @@
 ## Bill of materials 
 
 
+## Bill of Materials (BOM)
 
-<img width="1366" height="768" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/5a3cef9f-2e21-4280-98af-a97fb7b1613c" />
-
-<img width="1366" height="768" alt="Screenshot (64)" src="https://github.com/user-attachments/assets/3f264c49-80d9-462a-90cb-0557ea973954" />
-
-<img width="1366" height="768" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/e2e90645-2e25-4746-839d-1151ba160c07" />
-
-
-
+| SL | Part Name                 | Specification                                                                                                                                                     | Quantity |
+|----|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| 1  | ESP32                    | Input power: 5V DC; Logic: 3.3V DC; Pins used: D32 (Input), D21 (Output), D22 (Output)                                                                             | 1        |
+| 2  | Two Channel Relay Module | Control Voltage: 5V DC; Trigger: LOW-level; Load Voltage (max): 30V DC; Load Current (max): 10A; Channels: 2 independent                                         | 1        |
+| 3  | Rain Sensor Module       | Supply: 3.3V–5V DC; Output Used: Digital (DO); DO = LOW when wet, HIGH when dry                                                                                   | 1        |
+| 4  | DC Motor                 | Rated Voltage: 12V DC; Function: Bidirectional rotation                                                                                                            | 1        |
+| 5  | 12V DC Adapter           | Output Voltage: 12V DC                                                                                                                                              | 1        |
+| 6  | Breadboard               | Type: Full-size (840 points)                                                                                                                                        | 1        |
+| 7  | Jumper Wires             | Used for electrical connections                                                                                                                                     | n        |
+| 8  | Gear                     | Transfers torque using teeth                                                                                                                                        | 2        |
+| 9  | Motor Clamp              | Metal bracket to mount DC motor securely                                                                                                                           | 1        |
+| 10 | Nylon Rod                | Strong engineering plastic for gears, bearings; high wear resistance                                                                                               | n        |
+| 11 | Acrylic Sheet            | Transparent, impact-resistant plastic for enclosures, glazing, displays                                                                                             | n        |
+| 12 | Foam Sheets              | Provide cushioning, insulation, and rigidity                                                                                                                        | n        |
+| 13 | U-Clamps                 | Secure pipes, wires, or components using U-shaped threaded fasteners                                                                                                | n        |
+| 14 | Aluminium / Plastic Pipe | Hollow pipe used to pass wires; lightweight and strong                                                                                                              | n        |
+| 15 | Soldering Lead           | Used for joining wires                                                                                                                                              | n        |
+| 16 | Fabric                   | Used for umbrella canopy                                                                                                                                             | 1        |
+| 18 | Nuts                     | Secure mechanical joints by clamping materials                                                                                                                      | 12       |
+| 19 | Bolts                    | Fasteners used with nuts                                                                                                                                             | 12       |
+| 20 | Washers                  | Load distribution; prevents loosening                                                                                                                               | 12       |
 
 
 
