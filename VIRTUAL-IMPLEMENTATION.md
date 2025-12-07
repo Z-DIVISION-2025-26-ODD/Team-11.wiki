@@ -61,11 +61,11 @@
 
 ##Central rod 
 
-<img width="1366" height="768" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/7b77f219-3e45-4dd9-a60d-a04c13d88d46" />
-
+<img width="1366" height="768" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/b3983df5-b798-46b8-b6fc-7b879521c3be" />
 
 ##Ribs
-<img width="1366" height="768" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/3a26e3eb-34c4-4204-9f7b-034e1ad86a11" />
+
+<img width="1366" height="768" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/2d47809e-4dd1-4446-99e2-554150f6af8d" />
 
 
 ##Dc motor
