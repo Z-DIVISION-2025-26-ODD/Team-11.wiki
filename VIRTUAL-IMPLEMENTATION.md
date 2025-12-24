@@ -1,42 +1,70 @@
 ## 3D modeling
 
-<img width="1366" height="768" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/efacca2f-8349-4e0a-9e02-af62e5da35c0" />
+main rib (180*10*6)
+<img width="1366" height="768" alt="Screenshot (132)" src="https://github.com/user-attachments/assets/5acad3f4-0e17-41b1-aa84-d86957ad773b" />
 
-<img width="1366" height="768" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/22f82ad3-36cc-4346-bff4-1dcff4618ebc" />
+small rib (90*10*6)
+<img width="1366" height="768" alt="Screenshot (133)" src="https://github.com/user-attachments/assets/47cd6519-d44d-4f17-a8df-bfe86115583d" />
 
-<img width="1366" height="768" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/994e605a-faea-4dde-9d9c-2fc658c729bc" />
+top(20'')
+<img width="1366" height="768" alt="Screenshot (134)" src="https://github.com/user-attachments/assets/71b33e94-a022-4b10-869d-6e39c8b27c8d" />
 
-<img width="1366" height="768" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/07d90770-85a2-499c-be05-5cccaeefdc81" />
+bottom(20'')
+<img width="1366" height="768" alt="Screenshot (135)" src="https://github.com/user-attachments/assets/19fdd934-f102-4aba-8f68-9fe95c7c9095" />
 
-<img width="1366" height="768" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/0385e5bc-fb6d-4c87-a623-681e17923a3e" />
+gear
+<img width="1366" height="768" alt="Screenshot (136)" src="https://github.com/user-attachments/assets/37eddb21-fd05-4a90-ac87-b408c103839d" />
 
-<img width="1366" height="768" alt="Screenshot (71)" src="https://github.com/user-attachments/assets/485dee5f-f535-43aa-9d90-796b1b497fe5" />
+rack
+<img width="1366" height="768" alt="Screenshot (158)" src="https://github.com/user-attachments/assets/11c52af3-e5b5-46c6-9d84-dfaffa763f9c" />
 
-<img width="1366" height="768" alt="Screenshot (72)" src="https://github.com/user-attachments/assets/d4d16ffe-f993-4c26-9a62-9daf39512ad0" />
+umbrella rod
+<img width="1366" height="768" alt="Screenshot (139)" src="https://github.com/user-attachments/assets/83ffee94-1fb4-4d91-ab3e-b6e6848a4487" />
 
-<img width="1366" height="768" alt="Screenshot (73)" src="https://github.com/user-attachments/assets/73026183-bc9e-4a30-b54b-2a0686f0a6e8" />
+rack rod 
+<img width="1366" height="768" alt="Screenshot (140)" src="https://github.com/user-attachments/assets/89009764-3364-48ef-866b-32e3123e0231" />
 
-<img width="1366" height="768" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/85000aed-dd8b-431e-a704-67fc4cd76cdc" />
+motor clamp 
+<img width="1366" height="768" alt="Screenshot (141)" src="https://github.com/user-attachments/assets/88a99453-d41d-4c49-a39c-862a16129f51" />
 
-<img width="1366" height="768" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/84a4a2eb-0ef4-4cfc-9a3a-a20473a21fbb" />
+gear shaft 
+<img width="1366" height="768" alt="Screenshot (142)" src="https://github.com/user-attachments/assets/96c7803a-df7d-4892-835d-56797aca76ab" />
 
-<img width="1366" height="768" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/f5c95f95-f5c3-48dd-be47-15bebef7618c" />
+screw
+<img width="1366" height="768" alt="Screenshot (143)" src="https://github.com/user-attachments/assets/51aacb9c-d603-48f0-a5c2-f5473a5df3d3" />
 
-<img width="1366" height="768" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/c0468570-5863-4019-9974-bddba700cd49" />
+rack assembly 
+<img width="1366" height="768" alt="Screenshot (144)" src="https://github.com/user-attachments/assets/361449bc-e59c-4a08-9bd6-63aa54adbe19" />
 
-<img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/ddecbc41-6952-4cc9-80b8-443896825bac" />
+main rib 
+<img width="1366" height="768" alt="Screenshot (148)" src="https://github.com/user-attachments/assets/97557e09-cb64-46f2-9a39-90a33ccf3bea" />
 
-<img width="1366" height="768" alt="Screenshot (96)" src="https://github.com/user-attachments/assets/e3919319-0382-433c-ae10-d5b6683d8982" />
+small rib 
+<img width="1366" height="768" alt="Screenshot (149)" src="https://github.com/user-attachments/assets/c5746066-dd62-4087-aa05-cd1d7e6540d3" />
 
-<img width="1366" height="768" alt="Screenshot (97)" src="https://github.com/user-attachments/assets/da769807-b618-4be4-a60e-8054bba80205" />
+Top
+<img width="1366" height="768" alt="Screenshot (150)" src="https://github.com/user-attachments/assets/7fb16cd5-2351-415c-8946-e37511f7c162" />
 
-<img width="1366" height="768" alt="Screenshot (98)" src="https://github.com/user-attachments/assets/71adffd8-ce2e-4491-9aaf-625a113b8a5d" />
+bottom
+<img width="1366" height="768" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/58f5a547-bfd3-4f89-bbbf-cbe03411995e" />
 
-<img width="1366" height="768" alt="Screenshot (79)" src="https://github.com/user-attachments/assets/a6619536-6d3a-42b4-97bd-4d8ab762f95e" />
+assembly 1 
+<img width="1366" height="768" alt="Screenshot (145)" src="https://github.com/user-attachments/assets/581b48d3-8960-40eb-9203-0179f71d6920" />
 
-<img width="1366" height="768" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/16e30605-aee1-4fcc-9af8-5346d3be54dc" />
+assembly 2 
+<img width="1366" height="768" alt="Screenshot (157)" src="https://github.com/user-attachments/assets/cb817ccc-cd32-420a-a5b1-06144c78be13" />
 
+part studio 1 
+<img width="1366" height="768" alt="Screenshot (147)" src="https://github.com/user-attachments/assets/89bd9d40-06d5-4836-9d64-dacf6a99d106" />
 
+part 1 drawing 2 
+<img width="1366" height="768" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/efb514ab-7bab-4455-b3c4-00888ea4cdf2" />
+
+part 1 drawing 1 
+<img width="1366" height="768" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/fa2c650c-b7c7-45b7-a8aa-4209671a8194" />
+
+assembly 3 
+<img width="1366" height="768" alt="Screenshot (154)" src="https://github.com/user-attachments/assets/f64d7548-dbed-4355-ad2e-63a57f46cb32" />
 
 ## Circuit Diagram 
 
