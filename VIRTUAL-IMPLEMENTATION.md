@@ -69,8 +69,10 @@ assembly 3
 ## Circuit Diagram 
 
 
+[Cirkit Designer IDE new.pdf](https://github.com/user-attachments/files/24502003/Cirkit.Designer.IDE.new.pdf)
 
-<img width="1366" height="768" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/26c2c7c2-822d-49bf-8f34-642f56713768" />
+
+<img width="1366" height="768" alt="Screenshot (401)" src="https://github.com/user-attachments/assets/9cadc4c9-0f33-47d4-b0e5-64b6c8a34731" />
 
 
 ## 2D Design
